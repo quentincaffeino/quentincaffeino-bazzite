@@ -6,6 +6,9 @@
 
   "rebaseWhen": "never",
 
+  // Wait before proposing new releases
+  "minimumReleaseAge": "7 days",
+
   "packageRules": [
     {
       "automerge": true,
